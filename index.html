@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172c34"><title>Colecciopedia · Atlas de Aionios</title><link rel="stylesheet" href="atlas.css"><script defer src="datos.js"></script><script defer src="forja-datos.js"></script><script defer src="atlas.js"></script></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#inicio"><span class="compass" aria-hidden="true">✥</span> Atlas de Aionios</a><nav aria-label="Secciones"><a href="#misiones" id="navM">Misiones</a><a href="#objetos" id="navO">Objetos</a><a href="#gemas" id="navG">Gemas</a></nav><button id="about" class="about" aria-label="Ver fuentes de la guía"><i data-icon="book"></i><span>Fuentes</span></button></div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap heroInner"><div class="game"><span></span>Xenoblade Chronicles 3</div><h1 id="pageTitle">Colecciopedia</h1><p id="pageIntro">Los encargos de Aionios, objeto por objeto.</p><div class="facts" id="catalogFacts"><span><i data-icon="cards"></i><b id="numC">…</b> misiones</span><em></em><span><i data-icon="gem"></i><b id="numI">…</b> objetos</span></div><div class="facts" id="gemFacts" hidden><span><i data-icon="gem"></i><b id="numG"></b> gemas</span><em></em><span><i data-icon="book"></i><b id="numR"></b> recetas</span></div></div></section>
+<div class="wrap layout">
+<aside id="catalogSidebar"><section class="progressBox"><div class="sideLabel"><i data-icon="flag"></i> Tu progreso</div><div class="progressText"><strong id="percent">0<span>%</span></strong><span id="fraction"></span></div><progress id="progress" value="0" max="100" aria-label="Misiones completadas"></progress><p id="storageNote">Guardado en este navegador</p></section>
+<section class="colonies"><div class="sideLabel"><i data-icon="filter"></i> Filtrar por colonia</div><div id="colonyChoices"></div><label class="mobileFilter" for="colonySelect">Colonia<select id="colonySelect"></select></label></section></aside>
+<aside id="forgeSidebar" hidden><div class="sideLabel"><i data-icon="gem"></i> Seleccionar gema</div>
+<label class="search forgeSearch"><i data-icon="search"></i><input id="gemQuery" type="search" aria-label="Buscar gema o material" placeholder="Gema o material…" autocomplete="off"></label>
+<div id="gemChoices" aria-label="Gemas"></div><label class="mobileGem" for="gemSelect">Gema<select id="gemSelect"></select></label></aside>
+<section class="catalog" id="catalog"><div class="sectionTop"><div class="directory"><span class="rule"></span> Cuaderno de campo</div><h2 id="heading">Misiones de entrega</h2></div>
+<label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Buscar personaje, objeto o ubicación…" autocomplete="off" aria-label="Buscar personaje, objeto o ubicación"><kbd>/</kbd></label>
+<div class="resultsBar"><div id="states" class="tabs" aria-label="Estado de las misiones"><button data-state="all" aria-pressed="true">Todas</button><button data-state="todo" aria-pressed="false">Pendientes</button><button data-state="done" aria-pressed="false">Completadas</button></div><span id="matches" role="status"></span></div>
+<div id="results"></div></section>
+<section class="catalog" id="forge" hidden aria-label="Receta de forja"><div id="gemRecipe"></div></section></div></main>
+<footer><div class="wrap"><span>Atlas de Aionios</span><span>Guía de Xenoblade Chronicles 3</span></div></footer>
+<dialog id="routeDialog" aria-labelledby="routeTitle"><form method="dialog"><button class="close" aria-label="Cerrar mapa">×</button></form>
+<div id="routeRegion" class="directory"></div><h2 id="routeTitle"></h2>
+<label class="routeChoice" for="routeSelect">Lugar de obtención<select id="routeSelect"></select></label>
+<div id="routeBody"></div></dialog>
+<dialog id="credits"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><div class="directory">Atlas de Aionios</div><h2>Fuentes de la guía</h2><div id="sources"><p>Las 160 tarjetas corresponden al juego principal e incluyen encargos que dependen de decisiones de la historia.</p><ul>
+<li><a href="https://xenobladedata.github.io/xb3_200_dlc4/BTL_GemCraft.html">Recetas de forja</a> · Materiales, rangos y costes del juego principal.</li>
+<li><a href="https://xenobladedata.github.io/xb3_200_dlc4/ITM_Collepedia.html">Xenoblade Data Hub</a> · Objetos y cantidades de cada tarjeta.</li>
+<li><a href="https://www.xenoserieswiki.org/wiki/Collectopaedia_Card">Xeno Series Wiki</a> · Solicitantes, nombres en español y métodos de obtención.</li>
+<li><a href="https://xenobladedata.github.io/xb3_200_dlc4/SYS_GimmickLocation_dlc04.html">Coordenadas del juego</a> · Zonas de recolección, enemigos y marcadores de viaje rápido.</li><li><a href="https://www.xenoserieswiki.org/wiki/Category:Modified_map_images_(XC3)">Mapas de Aionios</a> · Cartografía y capturas del juego recopiladas por Xeno Series Wiki.</li>
+</ul><p class="credit">Paisaje de <a href="https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Xenoblade-Chronicles-3-2168340.html">Xenoblade Chronicles 3</a> © Nintendo / MONOLITHSOFT.</p></div></dialog>
+</body></html>
