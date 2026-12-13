@@ -140,6 +140,19 @@ function render() {
   $('results').innerHTML = html || '<div class="empty">Ningún resultado con estos filtros.<button id="clearFilters">Quitar filtros</button></div>';
   $('states').querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', button.dataset.state === state));
 }
+const descriptionTag = document.querySelector('meta[name="description"]');
+const sectionMetadata = {
+  misiones: {title: document.title, description: descriptionTag.content},
+  objetos: {
+    title: 'Dónde encontrar objetos en Xenoblade Chronicles 3 | Atlas de Aionios',
+    description: 'Busca los 388 objetos de la Colecciopedia de Xenoblade Chronicles 3 y consulta sus ubicaciones en el mapa, cómo conseguirlos y quién los pide.'
+  },
+  gemas: {
+    title: 'Forja de gemas de Xenoblade Chronicles 3 | Materiales y mapas',
+    description: 'Consulta las 200 recetas de gemas de Xenoblade Chronicles 3. Localiza en el mapa los materiales de cada rango y comprueba su rareza y cantidad.'
+  }
+};
+
 function setMode() {
   mode = {'#objetos':'objetos', '#gemas':'gemas'}[location.hash] || 'misiones';
   const forging = mode === 'gemas';
@@ -147,7 +160,8 @@ function setMode() {
   for (const id of ['forgeSidebar','forge','gemFacts']) $(id).hidden = !forging;
   $('pageTitle').textContent = forging ? 'Forja de gemas' : 'Colecciopedia';
   $('pageIntro').textContent = forging ? 'Elige una gema y su rango para localizar los materiales.' : 'Los encargos de Aionios, objeto por objeto.';
-  document.title = $('pageTitle').textContent + ' · Atlas de Aionios';
+  document.title = sectionMetadata[mode].title;
+  descriptionTag.content = sectionMetadata[mode].description;
   for (const [section, navId] of [['misiones','navM'], ['objetos','navO'], ['gemas','navG']]) {
     if (mode === section) $(navId).setAttribute('aria-current','page');
     else $(navId).removeAttribute('aria-current');

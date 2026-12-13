@@ -1,9 +1,58 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172c34"><title>Colecciopedia · Atlas de Aionios</title><link rel="stylesheet" href="atlas.css"><script defer src="datos.js"></script><script defer src="forja-datos.js"></script><script defer src="atlas.js"></script></head>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c34">
+  <title>Xenoblade Chronicles 3 | Colecciopedia y forja de gemas</title>
+  <meta name="description" content="Localiza en el mapa los 388 objetos de las 160 tarjetas de la Colecciopedia de Xenoblade Chronicles 3 y consulta las 200 recetas de forja de gemas.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://xgc1986.github.io/xc3-guide/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Atlas de Aionios">
+  <meta property="og:url" content="https://xgc1986.github.io/xc3-guide/">
+  <meta property="og:title" content="Xenoblade Chronicles 3 | Colecciopedia y forja de gemas">
+  <meta property="og:description" content="Consulta los mapas de la Colecciopedia, los puntos de viaje rápido y los materiales de las 20 gemas, del rango I al X.">
+  <meta property="og:image" content="https://xgc1986.github.io/xc3-guide/paisaje.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1349">
+  <meta property="og:image:height" content="611">
+  <meta property="og:image:alt" content="Praderas y montañas de Aionios en Xenoblade Chronicles 3">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xenoblade Chronicles 3 | Colecciopedia y forja de gemas">
+  <meta name="twitter:description" content="Mapas y ubicaciones para completar las 160 tarjetas de la Colecciopedia y conseguir los materiales de las 200 recetas de gemas.">
+  <meta name="twitter:image" content="https://xgc1986.github.io/xc3-guide/paisaje.webp">
+  <meta name="twitter:image:alt" content="Praderas y montañas de Aionios en Xenoblade Chronicles 3">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Xenoblade Chronicles 3 | Colecciopedia y forja de gemas",
+    "alternateName": "Atlas de Aionios",
+    "url": "https://xgc1986.github.io/xc3-guide/",
+    "inLanguage": "es",
+    "description": "Guía en español con mapas de los objetos de la Colecciopedia, encargos por colonia y recetas de forja de gemas por rango.",
+    "image": "https://xgc1986.github.io/xc3-guide/paisaje.webp",
+    "about": {
+      "@type": "VideoGame",
+      "name": "Xenoblade Chronicles 3",
+      "alternateName": "XC3"
+    },
+    "keywords": ["Colecciopedia", "Colectopedia", "ubicaciones de objetos", "forja de gemas", "mapas de Aionios"]
+  }
+  </script>
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="datos.js"></script>
+  <script defer src="forja-datos.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
 <body>
 <header><div class="wrap top"><a class="brand" href="#inicio"><span class="compass" aria-hidden="true">✥</span> Atlas de Aionios</a><nav aria-label="Secciones"><a href="#misiones" id="navM">Misiones</a><a href="#objetos" id="navO">Objetos</a><a href="#gemas" id="navG">Gemas</a></nav><button id="about" class="about" aria-label="Ver fuentes de la guía"><i data-icon="book"></i><span>Fuentes</span></button></div></header>
 <main id="inicio">
-<section class="hero"><div class="wrap heroInner"><div class="game"><span></span>Xenoblade Chronicles 3</div><h1 id="pageTitle">Colecciopedia</h1><p id="pageIntro">Los encargos de Aionios, objeto por objeto.</p><div class="facts" id="catalogFacts"><span><i data-icon="cards"></i><b id="numC">…</b> misiones</span><em></em><span><i data-icon="gem"></i><b id="numI">…</b> objetos</span></div><div class="facts" id="gemFacts" hidden><span><i data-icon="gem"></i><b id="numG"></b> gemas</span><em></em><span><i data-icon="book"></i><b id="numR"></b> recetas</span></div></div></section>
+<section class="hero"><div class="wrap heroInner"><div class="game"><span></span>Xenoblade Chronicles 3</div><h1 id="pageTitle">Colecciopedia</h1><p id="pageIntro">Los encargos de Aionios, objeto por objeto.</p><div class="facts" id="catalogFacts"><span><i data-icon="cards"></i><b id="numC">160</b> misiones</span><em></em><span><i data-icon="gem"></i><b id="numI">388</b> objetos</span></div><div class="facts" id="gemFacts" hidden><span><i data-icon="gem"></i><b id="numG">20</b> gemas</span><em></em><span><i data-icon="book"></i><b id="numR">200</b> recetas</span></div></div></section>
 <div class="wrap layout">
 <aside id="catalogSidebar"><section class="progressBox"><div class="sideLabel"><i data-icon="flag"></i> Tu progreso</div><div class="progressText"><strong id="percent">0<span>%</span></strong><span id="fraction"></span></div><progress id="progress" value="0" max="100" aria-label="Misiones completadas"></progress><p id="storageNote">Guardado en este navegador</p></section>
 <section class="colonies"><div class="sideLabel"><i data-icon="filter"></i> Filtrar por colonia</div><div id="colonyChoices"></div><label class="mobileFilter" for="colonySelect">Colonia<select id="colonySelect"></select></label></section></aside>
